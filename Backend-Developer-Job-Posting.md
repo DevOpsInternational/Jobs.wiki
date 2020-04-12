@@ -21,7 +21,7 @@ You are perfect match if you know these - **GraphQL, AWS, Prisma**
 
 We take a bow if you know any of these - **Neo4J, Sage Maker, Spark**
 
-Expert remote backend developer having good knowledge of **React.js ecosystem. **
+Expert remote backend developer having good knowledge of **React.js ecosystem.**
 
 Independent, scalable and willing to go the extra mile to develop products with clean code.
 Someone who doesn't build software only for work but also for himself/herself as a hobby to learn something new.
